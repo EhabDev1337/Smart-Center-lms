@@ -1,0 +1,40 @@
+export const teachers = [
+  {
+    id: 1,
+    slug: "ahmed-mohamed",
+    name: "أ/ أحمد محمد",
+    subject: "الرياضيات",
+    grade: "الثالث الثانوي",
+    rating: 4.9,
+    students: 2350,
+    price: 350,
+    image: "/teachers/teacher1.jpg",
+    bio: "خبرة أكثر من 15 سنة في تدريس الرياضيات.",
+  },
+
+  {
+    id: 2,
+    slug: "mohamed-khaled",
+    name: "أ/ محمد خالد",
+    subject: "الفيزياء",
+    grade: "الثالث الثانوي",
+    rating: 4.8,
+    students: 1870,
+    price: 300,
+    image: "/teachers/teacher2.jpg",
+    bio: "من أفضل مدرسي الفيزياء في الثانوية العامة.",
+  },
+
+  {
+    id: 3,
+    slug: "youssef-hassan",
+    name: "أ/ يوسف حسن",
+    subject: "الكيمياء",
+    grade: "الثالث الثانوي",
+    rating: 5,
+    students: 3120,
+    price: 400,
+    image: "/teachers/teacher3.jpg",
+    bio: "شرح بسيط وامتحانات أسبوعية.",
+  },
+];
